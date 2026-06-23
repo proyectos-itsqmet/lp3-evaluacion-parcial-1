@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Renta Facil</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Renta Facil</h1>
+    </header>
+
+    <main>
+
+      <section>
+        <h2>Datos del vehiculo</h2>
+
+        <form id="formVehiculo">
+          <label for="id">ID</label>
+          <input type="number" id="id" placeholder="Ingresa el ID" />
+
+          <label for="modelo">Modelo</label>
+          <input type="text" id="modelo" placeholder="Ingresa el modelo del vehiculo" />
+
+          <label for="categoria">Categoria</label>
+          <input type="text" id="categoria" placeholder="Ingresa la categoria del vehiculo" />
+
+          <label for="precioPorDia">Precio por dia</label>
+          <input type="number" id="precioPorDia" step="0.01" min="0" placeholder="Ingresa el precio del vehiculo" />
+
+          <label for="unidades">Unidades disponibles</label>
+          <input type="number" id="unidades" min="0" placeholder="Ingresa el stock del vehiculo" />
+
+          <label for="descripcion">Descripción (opcional)</label>
+          <input type="text" id="descripcion" placeholder="Descripcion del vehiculo" />
+        </form>
+
+        <div class="botones">
+          <button type="button" onclick="crear()">Crear</button>
+          <button type="button" onclick="buscarPorId()">Buscar por ID</button>
+          <button type="button" onclick="listarTodos()">Listar todos</button>
+          <button type="button" onclick="actualizar()">Actualizar</button>
+          <button type="button" onclick="eliminar()">Eliminar</button>
+          <button type="button" onclick="limpiarFormulario()">Limpiar</button>
+        </div>
+      </section>
+
+
+      <section>
+        <h2>Respuesta del servidor</h2>
+        <div id="respuesta"><p class="info">No se encontraron datos</p></div>
+      </section>
+
+
+      <section>
+        <h2>Lista</h2>
+        <div id="tabla"><p class="info">Presiona Listar todos para ver los vehiculos</p></div>
+      </section>
+    </main>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
